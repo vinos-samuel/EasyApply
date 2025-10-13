@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Referron",
+    "slug": "referron",
+    "scheme": "referron",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.referron.app"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.referron.app"
+    }
+  }
+}
